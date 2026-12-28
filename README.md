@@ -5,6 +5,8 @@ Bright plaster walls, saturated gabled roofs, warm glowing windows —
 built for small village scenes in WeChat/Douyin mini-games, Godot,
 Unity, or three.js.
 
+![10_Stable preview](previews/10_Stable.png)
+
 ![09_Bakery preview](previews/09_Bakery.png)
 
 ## Buildings
@@ -20,20 +22,24 @@ Unity, or three.js.
 | 07 | Warehouse | Timber barn doors with cross braces |
 | 08 | Watchtower | Stilt legs, railed platform, flag |
 | 09 | Bakery | Striped teal awning, bread sign, stone oven, smoking chimney |
+| 10 | Stable | Three open stalls, hay loft with pulley, paddock fences, water trough |
 
 Buildings 01–08 ship in [`zelda-buildings.zip`](zelda-buildings.zip)
 together with 12 procedural 1K textures and the Blender source
-(`zelda-buildings.blend`). Building 09 is available directly:
+(`zelda-buildings.blend`). Buildings 09–10 are available directly:
 
 - [`glb/09_Bakery.glb`](glb/09_Bakery.glb) — 70 parts, 3,728 triangles,
   self-contained materials, no external textures.
-- [`scripts/build_09_bakery.py`](scripts/build_09_bakery.py) — the
-  pure-Python generator that rebuilds the GLB and its preview
+- [`glb/10_Stable.glb`](glb/10_Stable.glb) — 90 parts, 3,680 triangles,
+  self-contained materials, no external textures.
+- [`scripts/build_09_bakery.py`](scripts/build_09_bakery.py) and
+  [`scripts/build_10_stable.py`](scripts/build_10_stable.py) — pure-Python
+  generators that rebuild each GLB and its preview
   (stdlib + Pillow, no Blender required):
 
   ```bash
   pip install pillow numpy
-  python3 scripts/build_09_bakery.py
+  python3 scripts/build_10_stable.py
   ```
 
 ## Usage
@@ -54,7 +60,7 @@ at `y = 0`.
 
 ## Roadmap
 
-One new building every week. Next up: stable, library, potion shop.
+One new building every week. Next up: library, potion shop, inn annex.
 Issues and pull requests are welcome.
 
 ## License
